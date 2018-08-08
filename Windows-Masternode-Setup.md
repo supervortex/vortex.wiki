@@ -22,7 +22,7 @@
 
 `masternode=1`
 
-`masternodeprivkey= (yourprivatekey)`
+`masternodeprivkey= (yourmasternodeprivatekey)`
 
 
 
