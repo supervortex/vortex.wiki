@@ -16,11 +16,14 @@
 
 6.In the Console Debug window enter "masternode genkey" and copy the result. This is your MASTERNODE PRIVKEY.
 
-7.Open configuration file Vortex.conf in Notepad - this config file is located at %appdata%/Vortex directory. Then paste in the following.
+7.Open configuration file Vortex.conf in Notepad - this config file is located at %appdata%/Vortex directory. Then paste in the following:
 
 
-masternode=1
-masternodeprivkey= (yourprivatekey)
+
+`masternode=1`
+
+`masternodeprivkey= (yourprivatekey)`
+
 
 
 8.Now save and close the config file.
