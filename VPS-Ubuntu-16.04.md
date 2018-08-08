@@ -112,25 +112,25 @@ nano ~/.Vortex/Vortex.conf
 ##navigate and edit the file to make it look like this:
 ##(Change username and password)
 
-rpcuser=(yourrandomuser)
+`rpcuser=(yourrandomuser)`
 
-rpcpassword=(yourrandompassword)
+`rpcpassword=(yourrandompassword)`
 
-rpcallowip=127.0.0.1
+`rpcallowip=127.0.0.1`
 
-listen=1
+`listen=1`
 
-server=1
+`server=1`
 
-daemon=1
+`daemon=1`
 
-logintimestamps=1
+`logintimestamps=1`
 
-maxconnections=256
+`maxconnections=256`
 
-masternode=1
+`masternode=1`
 
-masternodeprivkey=(from local wallet)
+`masternodeprivkey=(from local wallet)`
 
 ##(Save And Exit)
 
